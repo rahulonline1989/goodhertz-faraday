@@ -1,0 +1,3 @@
+# Goodhertz Faraday
+
+Windows reference.
